@@ -9,5 +9,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/mortisfication/hi-sour/blob/ee3d7e4fa9fc804bd802b35a9c8b0aebe9213008/some%20fancy%20thing.png" alt="secret code ayo sus" width="200"/>
+  <img src="https://github.com/mortisfication/hi-sour/blob/ee3d7e4fa9fc804bd802b35a9c8b0aebe9213008/some%20fancy%20thing.png" alt="hm" width="200"/>
 </p>
